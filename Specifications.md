@@ -51,7 +51,7 @@ Pour la formation à distance, il faut adjoindre à des outils de visioconféren
    1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer).
    1. Le formateur liste les notes pour une évaluation.
    1. Le formateur saisit les notes d'une évaluation.
-   1. Evaluation en ligne (questions ouvertes)
+   1. Dans le cas d'une évaluation en ligne (questions ouvertes)
       1. Correction par copie
       1. Correction par question
 1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
