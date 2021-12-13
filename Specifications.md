@@ -7,7 +7,7 @@ Pour la formation à distance, il faut adjoindre à des outils de visioconféren
 * Etudiants : personnes qui participent à une formation.
 * Participants : formateurs ou étudiants.
 * Gestionnaires : personnes qui gèrent la formation (administration).
-* Administrateurs : personnes qui administrent l'application (gestionnaires ou formateurs)
+* Administrateurs : personnes ayant les droits d'administrer un canal
 * Membres : formateurs, étudiants, ou gestionnaires.
 
 ## Notions
