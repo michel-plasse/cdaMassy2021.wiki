@@ -20,9 +20,10 @@
 
 1. Le formateur peut saisir le nom, les consignes et le nombre souhaité de personnes par groupe.
 1. Un nombre de groupes est calculé en fonction du nombre souhaité de personnes.
-1. Quand il reste plus qu'un membre en reliquat, alors le formateur peut choisir deux options de répartition.
+1. Quand il reste plus qu'un membre en reliquat, alors le formateur doit choisir entre deux options de répartition.
    1. Le reliquat est mis dans un groupe supplémentaire.
    1. Les membres qui restent sont ajoutés un par un selon le nombre de groupes.
+1. La composition de la répartition est affichée.
 1. Quand il reste un membre en reliquat, un groupe aura un membre de plus.
 1. L'exercice apparaît ensuite dans la liste des exercices du canal.
 
