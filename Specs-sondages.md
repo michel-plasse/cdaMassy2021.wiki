@@ -2,6 +2,7 @@
 _Permet un retour rapide des élèves au formateur._
 
 En tant que formateur:
+
 0. Lorsque dans un canal de conversation, je dois cliquer sur un bouton: créer sondage, 
    qui m'ouvre la fenêtre création sondage.
 1. Je dois choisir un type de sondage. 
