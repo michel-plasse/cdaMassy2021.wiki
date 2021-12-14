@@ -1,6 +1,6 @@
 # Specs affichage des sondages
 
-## En tant que participant, je peux afficher la liste des sondages, et donc voir les réponses postées sur chaque.
+## En tant que participant, je peux afficher la liste des sondages, et donc voir les réponses postées sur chacun.
 
 ## Tests d'acceptation
 1. Sont affichés l'énoncé, l'auteur du sondage, les éventuels choix de réponses d'un sondage, date.
