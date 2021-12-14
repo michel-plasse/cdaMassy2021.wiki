@@ -1,30 +1,30 @@
 # (fct 4)Gestion des canaux - spécifications
 
-## En tant que qu'administrateur , je peux gérer les membres d'un canal,
-### Tests d'acceptation
+## En tant que qu'administrateur, je peux gérer les membres d'un canal,
 
 1. ajouter
-
-1. 1.  je peux ajouter et retirer des membres avec des suggestions de saisie du nom ou du prenom.
+### Tests d'acceptation
+  1. je peux ajouter et retirer des membres avec des suggestions de saisie du nom ou du prenom.
 1.1 la suggestion de saisie ramène le prenom et le nom.
 1.1 je dois confirmer l'ajout.
 1.1 le membre ajouté s'affiche dans la liste des membres du canal.
 1.1 (les membres concernés seront notifiés après chaque modification.)
 
+1. supprimer
+### Tests d'acceptation
+
+je dois afficher la liste des membre d'un canal.
+je peux selectionner un ou plusieurs membres à partir du nom et du prenom.
+je doit cliquer sur le bouton supprimer.
+sur un popup qui affiche deux boutons "confirmer" et "annuler", je peux cliquer sur "confirmer" pour effectuer la suppression en affichant dans un autre popup les membres qui ont été supprimés.je peux cliquer sur "annuler" pour annuler la suppression.
+
+
 ## En tant qu'un membre,
 ### Tests d'acceptation
 
-
-Le membre liste les membres d'un canal.
-Le membre liste les canaux dont il est membre.
-
-1. je peux afficher la liste des membre d'un canal où je suis avec le nom et le prenom.
-1. je peux afficher une liste des canaux auquels je participe. 
+1. je peux afficher avec un bouton la liste des membres d'un canal où je suis avec le prenom et le nom.
+1. je peux afficher avec un bouton dans mon profil/dashboard1 une liste des canaux auquels je participe. 
 
 
-
-1. je peux créer un canal pour un séance de cours, un groupe étudiant et une session de formation.
-1. je peux supprimer un canal.
-1. je peux nomer et renomer un canal. 
 
 
