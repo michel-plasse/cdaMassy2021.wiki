@@ -3,6 +3,7 @@
 ## En tant que qu'administrateur, je peux gérer les membres d'un canal,
 ### Tests d'acceptation
 1. les membres sont listés par ordre alphabetique du prénom puis du nom.
+1. un bouton pour ajouter un membres est affiché.
 1. chaque membre affiche son prénom, son nom et un bouton pour supprimer.
 1. ajouter un membre au canal
    1. je peux saisir le nom ou le prénom d'un membre
