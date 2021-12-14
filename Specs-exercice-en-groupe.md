@@ -21,12 +21,12 @@
 1. Le formateur peut saisir le nom, les consignes et le nombre souhaité de personnes par groupe.
 1. Un nombre de groupes est calculé en fonction du nombre souhaité de personnes.
 1. Quand il reste des membres en reliquat, alors le formateur peut choisir plusieurs options de répartition.
-1. 1. Le formateur peut créer un groupe avec le reliquat.
-1. 1. Le formation peut répartir le reliquat dans les autres groupes.
+* Le formateur peut créer un groupe avec le reliquat.
+* Le formation peut répartir le reliquat dans les autres groupes.
 1. L’exercice est le même pour tous les groupes.
 1. Le formateur a plusieurs droits sur l’exercice en cours.
-1. 1. Le formateur peut modifier les paramètres (nom, consigne, nombre de personnes) de son exercice.
-1. 1. Le formateur peut supprimer les paramètres (nom, consigne, nombre de personnes) de son exercice.
+* Le formateur peut modifier les paramètres (nom, consigne, nombre de personnes) de son exercice.
+* Le formateur peut supprimer les paramètres (nom, consigne, nombre de personnes) de son exercice.
 1. Une fois l’exercice fini, le formateur peut le noter comme terminé.
 1. L’exercice terminé peut être archivé par le formateur.
 
