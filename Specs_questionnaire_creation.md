@@ -9,7 +9,7 @@ _En tant que formateur je peux créer un questionnaire pour mesurer les acquis d
 1. Pour chaque question:
     1. Je dois éditer la question
     1. Je dois créer au moins deux choix
-    1. je dois éditer chaque réponse
+    1. Je dois éditer chaque réponse
     1. Renseigner si la réponse est correcte ou pas.
 
 1. Je dois valider mon questionnaire.
