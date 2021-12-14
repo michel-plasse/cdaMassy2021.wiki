@@ -1,4 +1,6 @@
 # Tâches
+Les fonctionnalités ci-dessous vont donner lieu à plusieurs tâches : écriture du contrôleur, de la dao, du bean, de la vue, du JS éventuel, de la CSS et aussi de mise à jour de la procédure stockée réinitialisant la base.
+
 1. Créer la coquille /canaux/{idCanal} qui contient les liens vers toutes les actions et informations disponibles sur le canal (questionnaires, exercices, sondages, membres). Il y a des droits différents selon qu'on est formateur ou étudiant (gérer les membres).
 1. Lister les canaux de l'utilisateur (dans le menu) /canaux. Contrôleur + dao + vue. Classique.
 1. Lister les sondages (/canaux/{idCanal}/sondages). Un peu compliqué dans le dao et la vue car imbrications, et peut-être pagination (plus tard).
