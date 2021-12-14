@@ -14,7 +14,3 @@ pour avoir un retour rapide des participants
 1. Je dois valider le sondage
 1. Le sondage apparait dans la liste des sondages du canal
 1. Après validation, je suis redirigé dans le canal conversation, où le sondage est affiché
-
-
-Affichage d'un canal
-1. Lorsque dans un canal de conversation, un lien pour créer un sondage est affiché
