@@ -5,10 +5,10 @@
 ### 1. ajouter
 Tests d'acceptation
 	1. je peux ajouter et retirer des membres avec des suggestions de saisie du nom ou du prenom.
-    1. la suggestion de saisie ramène le prenom et le nom.
-    1. je dois confirmer l'ajout.
-    1. le membre ajouté s'affiche dans la liste des membres du canal.
-    1. (les membres concernés seront notifiés après chaque modification.)
+	1. la suggestion de saisie ramène le prenom et le nom.
+	1. je dois confirmer l'ajout.
+	1. le membre ajouté s'affiche dans la liste des membres du canal.
+	1. (les membres concernés seront notifiés après chaque modification.)
 
 ### 1. supprimer
 Tests d'acceptation
