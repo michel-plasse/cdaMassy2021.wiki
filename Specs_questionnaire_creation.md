@@ -1,6 +1,6 @@
 # Création Questionnaire
 
-_En tant que formateur je peux créer un questionnaire_
+_En tant que formateur je peux créer un questionnaire pour mesurer les acquis de chacun_
 
 ## Test d'acceptation:
 
