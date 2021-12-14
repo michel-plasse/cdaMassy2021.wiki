@@ -5,7 +5,7 @@
 
 1. ajouter
 
-1.1 je peux ajouter et retirer des membres avec des suggestions de saisie du nom ou du prenom.
+1.1. je peux ajouter et retirer des membres avec des suggestions de saisie du nom ou du prenom.
 1.1 la suggestion de saisie ramène le prenom et le nom.
 1.1 je dois confirmer l'ajout.
 1.1 le membre ajouté s'affiche dans la liste des membres du canal.
