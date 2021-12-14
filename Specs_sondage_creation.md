@@ -1,4 +1,4 @@
-# Creation d'un sondage 
+# Création d'un sondage 
 
 En tant que formateur,
 je peux créer un sondage dans un canal,
