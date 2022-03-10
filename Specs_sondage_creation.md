@@ -10,8 +10,8 @@ pour avoir un retour rapide des participants
 1. Je dois éditer la question (champs à remplir)
 1. Si choix multiples
    1. je dois ajouter au moins deux choix 
-   1. chaque choix est ajouté dynamiquement au formulaire à l'aide d'un bouton "Ajouter"
-   1. Je dois spécifier si le choix est  juste/incorrect ou indéfini.
+   1. je dois ajouter dynamiquement au formulaire à l'aide d'un bouton "Ajouter"
+   1. Je dois spécifier si ce nouvel ajout est une réponse juste/incorrecte ou indéfinie.
 
 1. Je dois valider le sondage
 1. Le sondage apparait dans la liste des sondages du canal
