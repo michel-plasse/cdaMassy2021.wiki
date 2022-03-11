@@ -20,7 +20,7 @@ Insister sur conception + gestion projet + sécurité
 	avec Spring/hibernate/REACT, en méthode agile
 	(projet de formation au Greta de Massy)
 * 4 itérations, implémentant au total 10 récits utilisateur, avec 50 tests d'acceptation.
-* Utilisation de git (300 commits), de wiki pour la documentation, d'un kanban
+* Utilisation de git (300 commits) en intégration continue, de wiki pour la documentation, d'un kanban
 	
 	
 ## Vocabulaire
