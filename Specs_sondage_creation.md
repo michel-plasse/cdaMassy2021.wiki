@@ -5,8 +5,6 @@ je peux créer un sondage dans un canal,
 pour avoir un retour rapide des participants
 ## Tests d'acceptation:
 
-1. Je dois choisir un type de sondage. 
-  (pouce,oui/non,choix-multiples,saisie-libre)
 1. Je dois éditer la question (champs à remplir)
 1. Si choix multiples
    1. je dois ajouter au moins deux choix 
